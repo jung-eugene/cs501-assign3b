@@ -11,7 +11,7 @@
 3. A red badge with the number **3** appears in the bottom-right corner.
 4. Tap the button to **show/hide** the badge.
 
-## Implementation (brief)
+## Implementation
 - Profile picture: gray circular `Box` (`CircleShape`, `.background(Color(0xFF636363))`) with centered text.
 - Badge: small circular `Box` aligned with `.align(Alignment.BottomEnd)`, red background, white border, and number “3”.
 - State: `var showBadge by remember { mutableStateOf(true) }` toggled by a `Button`.
